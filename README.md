@@ -21,6 +21,9 @@
 ## Screenshots
 
 <p align="center">
+ <div align="center">
+  <img src="docs/banner.png" width="100%" alt="UNTRIS Banner" />
+</div>
   <img src="docs/screenshots/timetable.png" width="23%" alt="Weekly Timetable" />
   <img src="docs/screenshots/details.png" width="23%" alt="Lesson Details Sheet" />
   <img src="docs/screenshots/theme.png" width="23%" alt="Ultra Glass & Outlines Settings" />
