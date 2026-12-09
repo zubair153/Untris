@@ -25,6 +25,11 @@
        width="100%"
        alt="UNTRIS – Stundenplan neu gedacht" />
 </p>
+<p align="center">
+  <img src="Neonvioletter%20Stundenplan-App%20Banner.png"
+       width="100%"
+       alt="UNTRIS – 2.0_LEAK" />
+</p>
 
 ---
 
