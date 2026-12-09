@@ -34,8 +34,8 @@ Grab the latest APK from the **[Releases page](https://github.com/zubair/UNTRI/r
 
 | Build | Who is it for? |
 | :--- | :--- |
-| **`UNTRI-vX.Y.Z-gms.apk`** | **Most users** — standard Android phones with Google Play Services. |
-| **`UNTRI-vX.Y.Z-foss.apk`** | **De-Googled devices** (GrapheneOS, LineageOS, microG) — free of proprietary Google dependencies. |
+| **`UNTRI-v1.2.0-gms.apk`** | **Most users** — standard Android phones with Google Play Services. |
+| **`UNTRI-v1.2.0-foss.apk`** | **De-Googled devices** (GrapheneOS, LineageOS, microG) — free of proprietary Google dependencies. |
 
 > **Built-in Auto-Updater:** Once installed, UNTRI checks GitHub Releases automatically and lets you update straight from **Settings → About** with one tap. *(Ignore `-debug.apk` files unless you're testing.)*
 
